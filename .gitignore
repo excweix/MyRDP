@@ -1,0 +1,28 @@
+# 构建产物与日志
+build/
+dist/
+*.log
+
+# 第三方依赖与编译工具（不随本仓库分发，构建前需自行准备，见 README「仓库范围」）
+thirdparty/
+.deps/
+.workbuddy/
+SimpleRemote-1.2/
+SimpleRemote-1.2.zip
+
+# 构建时自动生成的图标副本
+assets/MyRDP.ico
+assets/icon_1024.png
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# IDE 工具缓存
+.serena/
+
+# tools/ 下仅保留构建必需的 usb_hid_proxy.cpp 与 generate_app_icon.ps1，
+# 其余为 FreeRDP 运行库编译/调试辅助脚本（不随仓库分发）
+tools/*
+!tools/usb_hid_proxy.cpp
+!tools/generate_app_icon.ps1
